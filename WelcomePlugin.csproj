@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net48</TargetFramework>
+        <LangVersion>latest</LangVersion>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <!-- Référence à Exiled - Ajustez le chemin selon votre installation -->
+        <Reference Include="Exiled.API">
+            <HintPath>References\Exiled.API.dll</HintPath>
+        </Reference>
+
+        <Reference Include="Exiled.Events">
+            <HintPath>References\Exiled.Events.dll</HintPath>
+        </Reference>
+
+        <Reference Include="Assembly-CSharp">
+            <HintPath>References\Assembly-CSharp.dll</HintPath>
+        </Reference>
+    </ItemGroup>
+
+</Project>
