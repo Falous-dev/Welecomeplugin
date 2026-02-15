@@ -27,7 +27,7 @@ namespace WelcomePlugin
 
         private void OnPlayerVerified(VerifiedEventArgs ev)
         {
-            // Envoyer un broadcast privé au joueur qui vient de rejoindre
+
             ev.Player.Broadcast(Config.Duration, Config.WelcomeMessage, shouldClearPrevious: true);
             
             Log.Info($"Message de bienvenue envoyé à {ev.Player.Nickname}");
