@@ -6,7 +6,7 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <!-- Référence à Exiled - Ajustez le chemin selon votre installation -->
+
         <Reference Include="Exiled.API">
             <HintPath>References\Exiled.API.dll</HintPath>
         </Reference>
